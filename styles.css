@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f2f3ef;
+    color: #26352e;
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+}
+
+.main {
+    width: min(100% - 32px, 1080px);
+    margin: 0 auto;
+    padding: 48px 0 64px;
+}
+
+h1 {
+    margin: 0 0 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ccd4cd;
+    font-family: Georgia, serif;
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px 48px;
+}
+
+.card {
+    /* Две карточки делят ширину, оставшуюся после промежутка. */
+    width: calc((100% - 48px) / 2);
+    margin: 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ccd4cd;
+    overflow-wrap: anywhere;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #dce3dc;
+}
+
+.card figcaption {
+    padding-top: 12px;
+}
+
+.card time {
+    color: #53675b;
+    font-size: 0.875rem;
+}
+
+.card h2 {
+    margin: 4px 0;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+.card p {
+    margin: 0;
+    color: #405448;
+}
+
+@media (max-width: 600px) {
+    .main {
+        padding-top: 32px;
+    }
+
+    .gallery {
+        gap: 24px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
